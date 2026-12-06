@@ -100,4 +100,4 @@ streamlit run app.py
 - Advanced customer retention recommendations
 
 ## Author
-B.Tech Artificial Intelligence and Data Science
+SRI DEVI BALAGAN M
